@@ -1,0 +1,5 @@
+region            = "us-east-1"
+instance_type_web = "t3.micro"
+instance_type_db  = "t3.small"
+your_ip           = "102.89.82.71/32"
+key_name          = "techcorp-key"
